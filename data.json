@@ -1,0 +1,670 @@
+{
+"days": [
+{
+"day": 1,
+"date": "2026-12-05",
+"planned": 2,
+"lead": "Oyo SEMA: call 112",
+"run": [
+1
+],
+"items": [
+{
+"id": "C-ST-OY-EMERGENCY-call-112",
+"slug": "st-oy-emergency-call-112",
+"body": "Oyo · Emergency",
+"name": "Oyo State Emergency Management Agency",
+"langs": {
+"en": {
+"headline": "Fire, crash or sudden illness? Call 112. It costs nothing.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "en",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nFire, crash or sudden illness? Call 112. It costs nothing.\n\nPolice, fire service and ambulance answer on this one number, on any network, at any hour.\n\n1. Call 112 on any phone\n2. Give the place and say what is wrong\n3. Keep the line open\n\n✕ Use 112 for pranks or things that are not emergencies\n✓ Store 112 in your phone contacts now\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\n#PublicService #Oyo #EmergencyManagement #Oluyole #Dial112\n\nStore 112 in your phone contacts now.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Fire, crash or sudden illness? Call 112. It costs nothing.*\nPolice, fire service and ambulance answer on this one number, on any network, at any hour.\n\n1. Call 112 on any phone\n2. Give the place and say what is wrong\n3. Keep the line open\n\n✓ Store 112 in your phone contacts now\n✕ Use 112 for pranks or things that are not emergencies\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\nStore 112 in your phone contacts now.",
+"sms": "SAMPLE. Fire, crash or sudden illness in Oyo State? Call 112. It is free on every network, day and night. Say what happened and where."
+},
+"pcm": {
+"headline": "Fire, accident or sudden sickness? Call 112. E no cost anything.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nFire, accident or sudden sickness? Call 112. E no cost anything.\n\nPolice, fire service and ambulance dey answer dis one number, for any network, any time.\n\n1. Call 112 from any phone\n2. Talk where you dey and wetin happen\n3. No cut di call\n\n✕ Use 112 play joke or for wetin no be emergency\n✓ Save 112 for your phone contacts now\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\n#PublicService #Oyo #EmergencyManagement #Oluyole #Dial112\n\nSave 112 for your phone contacts now.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Fire, accident or sudden sickness? Call 112. E no cost anything.*\nPolice, fire service and ambulance dey answer dis one number, for any network, any time.\n\n1. Call 112 from any phone\n2. Talk where you dey and wetin happen\n3. No cut di call\n\n✓ Save 112 for your phone contacts now\n✕ Use 112 play joke or for wetin no be emergency\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\nSave 112 for your phone contacts now.",
+"sms": "SAMPLE. Oyo · Emergency: Fire, accident or sudden sickness? Call 112. E no cost anything. Save 112 for your phone contacts now."
+},
+"ha": {
+"headline": "Gobara, haɗari ko rashin lafiya kwatsam? Kira 112. Kyauta ne.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nGobara, haɗari ko rashin lafiya kwatsam? Kira 112. Kyauta ne.\n\n'Yan sanda, 'yan kwana-kwana da motar asibiti suna amsa wannan lamba ɗaya, a kowace hanyar sadarwa, a kowane lokaci.\n\n1. Kira 112 daga kowace waya\n2. Faɗi wurin da kake da abin da ya faru\n3. Kada ka katse wayar\n\n✕ Amfani da 112 don wasa ko don abin da ba gaggawa ba\n✓ Ajiye 112 cikin lambobin wayarka yanzu\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\n#PublicService #Oyo #EmergencyManagement #Oluyole #Dial112\n\nAjiye 112 cikin lambobin wayarka yanzu.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Gobara, haɗari ko rashin lafiya kwatsam? Kira 112. Kyauta ne.*\n'Yan sanda, 'yan kwana-kwana da motar asibiti suna amsa wannan lamba ɗaya, a kowace hanyar sadarwa, a kowane lokaci.\n\n1. Kira 112 daga kowace waya\n2. Faɗi wurin da kake da abin da ya faru\n3. Kada ka katse wayar\n\n✓ Ajiye 112 cikin lambobin wayarka yanzu\n✕ Amfani da 112 don wasa ko don abin da ba gaggawa ba\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\nAjiye 112 cikin lambobin wayarka yanzu.",
+"sms": "SAMPLE. Oyo · Emergency: Gobara, haɗari ko rashin lafiya kwatsam? Kira 112. Kyauta ne. Ajiye 112 cikin lambobin wayarka yanzu."
+},
+"yo": {
+"headline": "Iná, ìjàǹbá ọkọ̀ tàbí àìsàn òjijì? Ẹ pe 112. Kò ná yín ní nǹkan kan.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nIná, ìjàǹbá ọkọ̀ tàbí àìsàn òjijì? Ẹ pe 112. Kò ná yín ní nǹkan kan.\n\nỌlọ́pàá, panápaná àti ọkọ̀ aláìsàn ń dáhùn nọ́ńbà kan ṣoṣo yìí, lórí nẹ́tíwọ̀ọ̀kì èyíkéyìí, nígbàkígbà.\n\n1. Ẹ pe 112 lórí fóònù èyíkéyìí\n2. Ẹ sọ ibi tí ẹ wà àti ohun tó ṣẹlẹ̀\n3. Ẹ má ṣe gé ìpè náà\n\n✕ Lílo 112 fún eré tàbí fún ohun tí kì í ṣe pàjáwìrì\n✓ Ẹ fi 112 pamọ́ sínú fóònù yín báyìí\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\n#PublicService #Oyo #EmergencyManagement #Oluyole #Dial112\n\nẸ fi 112 pamọ́ sínú fóònù yín báyìí.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Iná, ìjàǹbá ọkọ̀ tàbí àìsàn òjijì? Ẹ pe 112. Kò ná yín ní nǹkan kan.*\nỌlọ́pàá, panápaná àti ọkọ̀ aláìsàn ń dáhùn nọ́ńbà kan ṣoṣo yìí, lórí nẹ́tíwọ̀ọ̀kì èyíkéyìí, nígbàkígbà.\n\n1. Ẹ pe 112 lórí fóònù èyíkéyìí\n2. Ẹ sọ ibi tí ẹ wà àti ohun tó ṣẹlẹ̀\n3. Ẹ má ṣe gé ìpè náà\n\n✓ Ẹ fi 112 pamọ́ sínú fóònù yín báyìí\n✕ Lílo 112 fún eré tàbí fún ohun tí kì í ṣe pàjáwìrì\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\nẸ fi 112 pamọ́ sínú fóònù yín báyìí.",
+"sms": "SAMPLE. Oyo · Emergency: Iná, ìjàǹbá ọkọ̀ tàbí àìsàn òjijì? Ẹ pe 112. Kò ná yín ní nǹkan kan. Ẹ fi 112 pamọ́ sínú fóònù yín báyìí."
+},
+"ig": {
+"headline": "Ọkụ, ihe mberede ụgbọ ala ma ọ bụ ọrịa ngwa ngwa? Kpọọ 112. Ọ bụ n'efu.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nỌkụ, ihe mberede ụgbọ ala ma ọ bụ ọrịa ngwa ngwa? Kpọọ 112. Ọ bụ n'efu.\n\nNdị uwe ojii, ndị mgbanyụ ọkụ na ụgbọ ndị ọrịa na-aza otu nọmba a, n'ụzọ nkwukọrịta ọ bụla, mgbe ọ bụla.\n\n1. Kpọọ 112 site na ekwentị ọ bụla\n2. Kwuo ebe ị nọ na ihe mere\n3. Egbutula oku ahụ\n\n✕ Iji 112 egwu egwu ma ọ bụ maka ihe na-abụghị mberede\n✓ Chekwaa 112 n'ekwentị gị ugbu a\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\n#PublicService #Oyo #EmergencyManagement #Oluyole #Dial112\n\nChekwaa 112 n'ekwentị gị ugbu a.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ọkụ, ihe mberede ụgbọ ala ma ọ bụ ọrịa ngwa ngwa? Kpọọ 112. Ọ bụ n'efu.*\nNdị uwe ojii, ndị mgbanyụ ọkụ na ụgbọ ndị ọrịa na-aza otu nọmba a, n'ụzọ nkwukọrịta ọ bụla, mgbe ọ bụla.\n\n1. Kpọọ 112 site na ekwentị ọ bụla\n2. Kwuo ebe ị nọ na ihe mere\n3. Egbutula oku ahụ\n\n✓ Chekwaa 112 n'ekwentị gị ugbu a\n✕ Iji 112 egwu egwu ma ọ bụ maka ihe na-abụghị mberede\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\nChekwaa 112 n'ekwentị gị ugbu a.",
+"sms": "SAMPLE. Oyo · Emergency: Ọkụ, ihe mberede ụgbọ ala ma ọ bụ ọrịa ngwa ngwa? Kpọọ 112. Ọ bụ n'efu. Chekwaa 112 n'ekwentị gị ugbu a."
+}
+}
+},
+{
+"id": "C-LG-OY-Oluyole-about",
+"slug": "lg-oy-oluyole-about",
+"body": "Oluyole LG",
+"name": "Oluyole Local Government",
+"langs": {
+"en": {
+"headline": "Oluyole Local Government: what it does for you.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "en",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nOluyole Local Government: what it does for you.\n\nThe council looks after markets, motor parks, local roads, drains and refuse collection.\n\n1. Bring local problems to the council office\n2. Your ward councillor can also help\n3. Collect an official receipt whenever you pay a fee\n\n✕ Hand a council fee to anyone who gives no council receipt\n✓ Insist on a council receipt each time you pay\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\n#PublicService #Oyo #LocalCouncil #Oluyole #OluyoleLG\n\nInsist on a council receipt each time you pay.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Oluyole Local Government: what it does for you.*\nThe council looks after markets, motor parks, local roads, drains and refuse collection.\n\n1. Bring local problems to the council office\n2. Your ward councillor can also help\n3. Collect an official receipt whenever you pay a fee\n\n✓ Insist on a council receipt each time you pay\n✕ Hand a council fee to anyone who gives no council receipt\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\nInsist on a council receipt each time you pay.",
+"sms": "SAMPLE. Oluyole Local Government runs local markets, motor parks, roads, drains and refuse. Take local problems to the council. Get a receipt for every fee."
+},
+"pcm": {
+"headline": "Oluyole Local Government: wetin e dey do for you.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nOluyole Local Government: wetin e dey do for you.\n\nCouncil dey take care of market, motor park, local road, gutter and dirty packing.\n\n1. Carry local wahala go council office\n2. Your ward councillor fit help too\n3. Collect official receipt anytime you pay fee\n\n✕ Give council fee to person wey no give council receipt\n✓ Make sure say you collect council receipt every time you pay\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\n#PublicService #Oyo #LocalCouncil #Oluyole #OluyoleLG\n\nMake sure say you collect council receipt every time you pay.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Oluyole Local Government: wetin e dey do for you.*\nCouncil dey take care of market, motor park, local road, gutter and dirty packing.\n\n1. Carry local wahala go council office\n2. Your ward councillor fit help too\n3. Collect official receipt anytime you pay fee\n\n✓ Make sure say you collect council receipt every time you pay\n✕ Give council fee to person wey no give council receipt\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\nMake sure say you collect council receipt every time you pay.",
+"sms": "SAMPLE. Oluyole LG: Oluyole Local Government: wetin e dey do for you. Make sure say you collect council receipt every time you pay."
+},
+"ha": {
+"headline": "Ƙaramar Hukumar Oluyole: abin da take yi muku.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nƘaramar Hukumar Oluyole: abin da take yi muku.\n\nƘaramar hukuma ce ke kula da kasuwanni, tashoshin mota, hanyoyin cikin gari, magudanan ruwa da kwashe shara.\n\n1. Kai matsalolin unguwa ofishin ƙaramar hukuma\n2. Kansilan mazaɓarku ma zai iya taimaka\n3. Karɓi rasit na hukuma duk lokacin da ka biya kuɗi\n\n✕ Ba da kuɗin ƙaramar hukuma ga wanda bai ba ka rasit ba\n✓ Nace sai an ba ka rasit na ƙaramar hukuma a duk lokacin da ka biya\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\n#PublicService #Oyo #LocalCouncil #Oluyole #OluyoleLG\n\nNace sai an ba ka rasit na ƙaramar hukuma a duk lokacin da ka biya.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ƙaramar Hukumar Oluyole: abin da take yi muku.*\nƘaramar hukuma ce ke kula da kasuwanni, tashoshin mota, hanyoyin cikin gari, magudanan ruwa da kwashe shara.\n\n1. Kai matsalolin unguwa ofishin ƙaramar hukuma\n2. Kansilan mazaɓarku ma zai iya taimaka\n3. Karɓi rasit na hukuma duk lokacin da ka biya kuɗi\n\n✓ Nace sai an ba ka rasit na ƙaramar hukuma a duk lokacin da ka biya\n✕ Ba da kuɗin ƙaramar hukuma ga wanda bai ba ka rasit ba\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\nNace sai an ba ka rasit na ƙaramar hukuma a duk lokacin da ka biya.",
+"sms": "SAMPLE. Oluyole LG: Ƙaramar Hukumar Oluyole: abin da take yi muku. Nace sai an ba ka rasit na ƙaramar hukuma a duk lokacin da ka biya."
+},
+"yo": {
+"headline": "Ìjọba Ìbílẹ̀ Oluyole: ohun tí ó ń ṣe fún yín.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nÌjọba Ìbílẹ̀ Oluyole: ohun tí ó ń ṣe fún yín.\n\nKáànsìlì ló ń bójú tó ọjà, ibùdókọ̀, ọ̀nà àdúgbò, ọ̀gbàrá àti kíkó ìdọ̀tí.\n\n1. Ẹ gbé ìṣòro àdúgbò lọ sí ọ́fíìsì káànsìlì\n2. Káńsílọ̀ wọ́ọ̀dù yín náà lè ràn yín lọ́wọ́\n3. Ẹ gba ìwé ẹ̀rí ìsanwó nígbàkígbà tí ẹ bá san owó kan\n\n✕ Fífún ẹni tí kò fún yín ní ìwé ẹ̀rí káànsìlì ní owó káànsìlì\n✓ Ẹ tẹnu mọ́ ìwé ẹ̀rí káànsìlì nígbàkúgbà tí ẹ bá sanwó\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\n#PublicService #Oyo #LocalCouncil #Oluyole #OluyoleLG\n\nẸ tẹnu mọ́ ìwé ẹ̀rí káànsìlì nígbàkúgbà tí ẹ bá sanwó.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ìjọba Ìbílẹ̀ Oluyole: ohun tí ó ń ṣe fún yín.*\nKáànsìlì ló ń bójú tó ọjà, ibùdókọ̀, ọ̀nà àdúgbò, ọ̀gbàrá àti kíkó ìdọ̀tí.\n\n1. Ẹ gbé ìṣòro àdúgbò lọ sí ọ́fíìsì káànsìlì\n2. Káńsílọ̀ wọ́ọ̀dù yín náà lè ràn yín lọ́wọ́\n3. Ẹ gba ìwé ẹ̀rí ìsanwó nígbàkígbà tí ẹ bá san owó kan\n\n✓ Ẹ tẹnu mọ́ ìwé ẹ̀rí káànsìlì nígbàkúgbà tí ẹ bá sanwó\n✕ Fífún ẹni tí kò fún yín ní ìwé ẹ̀rí káànsìlì ní owó káànsìlì\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\nẸ tẹnu mọ́ ìwé ẹ̀rí káànsìlì nígbàkúgbà tí ẹ bá sanwó.",
+"sms": "SAMPLE. Oluyole LG: Ìjọba Ìbílẹ̀ Oluyole: ohun tí ó ń ṣe fún yín. Ẹ tẹnu mọ́ ìwé ẹ̀rí káànsìlì nígbàkúgbà tí ẹ bá sanwó."
+},
+"ig": {
+"headline": "Ọchịchị Ime Obodo Oluyole: ihe ọ na-emere gị.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nỌchịchị Ime Obodo Oluyole: ihe ọ na-emere gị.\n\nKansịl na-elekọta ahịa, ebe nkwụsị ụgbọ ala, okporo ụzọ obodo, olulu mmiri na ibupụ mkpofu.\n\n1. Weta nsogbu obodo n'ọfịs kansịl\n2. Kansịlọ wọọdụ gị nwekwara ike inyere aka\n3. Nara akwụkwọ nnata gọọmentị oge ọ bụla ị kwụrụ ụgwọ\n\n✕ Inye onye na-enyeghị akwụkwọ nnata kansịl ụgwọ kansịl\n✓ Siri ọnwụ ka e nye gị akwụkwọ nnata kansịl oge ọ bụla ị kwụrụ ụgwọ\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\n#PublicService #Oyo #LocalCouncil #Oluyole #OluyoleLG\n\nSiri ọnwụ ka e nye gị akwụkwọ nnata kansịl oge ọ bụla ị kwụrụ ụgwọ.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ọchịchị Ime Obodo Oluyole: ihe ọ na-emere gị.*\nKansịl na-elekọta ahịa, ebe nkwụsị ụgbọ ala, okporo ụzọ obodo, olulu mmiri na ibupụ mkpofu.\n\n1. Weta nsogbu obodo n'ọfịs kansịl\n2. Kansịlọ wọọdụ gị nwekwara ike inyere aka\n3. Nara akwụkwọ nnata gọọmentị oge ọ bụla ị kwụrụ ụgwọ\n\n✓ Siri ọnwụ ka e nye gị akwụkwọ nnata kansịl oge ọ bụla ị kwụrụ ụgwọ\n✕ Inye onye na-enyeghị akwụkwọ nnata kansịl ụgwọ kansịl\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\nSiri ọnwụ ka e nye gị akwụkwọ nnata kansịl oge ọ bụla ị kwụrụ ụgwọ.",
+"sms": "SAMPLE. Oluyole LG: Ọchịchị Ime Obodo Oluyole: ihe ọ na-emere gị. Siri ọnwụ ka e nye gị akwụkwọ nnata kansịl oge ọ bụla ị kwụrụ ụgwọ."
+}
+}
+}
+]
+},
+{
+"day": 2,
+"date": "2026-12-06",
+"planned": 2,
+"lead": "Water Corporation: boil water",
+"run": [
+1
+],
+"items": [
+{
+"id": "C-ST-OY-WATER-boil-water",
+"slug": "st-oy-water-boil-water",
+"body": "Oyo · Water",
+"name": "Water Corporation of Oyo State",
+"langs": {
+"en": {
+"headline": "Safe drinking water at home: boil first, cover after.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "en",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nSafe drinking water at home: boil first, cover after.\n\nNCDC advice: boil water you will drink, then keep it in a clean container with a lid.\n\n1. Start with water from a source you know is safe\n2. Heat the water until it boils\n3. Pour it into a clean pot or jar with a lid\n\n✕ Drink from a tank or bucket that is left open\n✓ Keep a lid on drinking water at all times\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\n#PublicService #Oyo #WaterSupply #Oluyole #SafeWater\n\nKeep a lid on drinking water at all times.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Safe drinking water at home: boil first, cover after.*\nNCDC advice: boil water you will drink, then keep it in a clean container with a lid.\n\n1. Start with water from a source you know is safe\n2. Heat the water until it boils\n3. Pour it into a clean pot or jar with a lid\n\n✓ Keep a lid on drinking water at all times\n✕ Drink from a tank or bucket that is left open\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\nKeep a lid on drinking water at all times.",
+"sms": "SAMPLE. Safe drinking water at home: choose a safe source, boil it, then keep it in a clean container with a lid. NCDC advice."
+},
+"pcm": {
+"headline": "Clean drinking water for house: boil am first, cover am after.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nClean drinking water for house: boil am first, cover am after.\n\nNCDC advice: boil di water wey you go drink, then keep am for clean container wey get cover.\n\n1. Start with water from place wey you know say e safe\n2. Heat di water until e boil\n3. Pour am inside clean pot or jar wey get cover\n\n✕ Drink from tank or bucket wey dem leave open\n✓ Make sure say drinking water dey covered every time\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\n#PublicService #Oyo #WaterSupply #Oluyole #SafeWater\n\nMake sure say drinking water dey covered every time.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Clean drinking water for house: boil am first, cover am after.*\nNCDC advice: boil di water wey you go drink, then keep am for clean container wey get cover.\n\n1. Start with water from place wey you know say e safe\n2. Heat di water until e boil\n3. Pour am inside clean pot or jar wey get cover\n\n✓ Make sure say drinking water dey covered every time\n✕ Drink from tank or bucket wey dem leave open\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\nMake sure say drinking water dey covered every time.",
+"sms": "SAMPLE. Oyo · Water: Clean drinking water for house: boil am first, cover am after. Make sure say drinking water dey covered every time."
+},
+"ha": {
+"headline": "Ruwan sha mai tsafta a gida: a tafasa tukuna, sannan a rufe.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nRuwan sha mai tsafta a gida: a tafasa tukuna, sannan a rufe.\n\nShawarar NCDC: a tafasa ruwan da za a sha, sannan a ajiye shi a cikin akwati mai tsafta mai murfi.\n\n1. Fara da ruwa daga inda ka san yana da tsafta\n2. Dafa ruwan har ya tafasa\n3. Zuba shi a cikin tukunya ko tulu mai tsafta mai murfi\n\n✕ Shan ruwa daga tanki ko bokitin da aka bari a buɗe\n✓ Rufe ruwan sha a kowane lokaci\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\n#PublicService #Oyo #WaterSupply #Oluyole #SafeWater\n\nRufe ruwan sha a kowane lokaci.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ruwan sha mai tsafta a gida: a tafasa tukuna, sannan a rufe.*\nShawarar NCDC: a tafasa ruwan da za a sha, sannan a ajiye shi a cikin akwati mai tsafta mai murfi.\n\n1. Fara da ruwa daga inda ka san yana da tsafta\n2. Dafa ruwan har ya tafasa\n3. Zuba shi a cikin tukunya ko tulu mai tsafta mai murfi\n\n✓ Rufe ruwan sha a kowane lokaci\n✕ Shan ruwa daga tanki ko bokitin da aka bari a buɗe\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\nRufe ruwan sha a kowane lokaci.",
+"sms": "SAMPLE. Oyo · Water: Ruwan sha mai tsafta a gida: a tafasa tukuna, sannan a rufe. Rufe ruwan sha a kowane lokaci."
+},
+"yo": {
+"headline": "Omi mímu tó mọ́ nílé: ẹ kọ́kọ́ sè é, lẹ́yìn náà ẹ bò ó.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nOmi mímu tó mọ́ nílé: ẹ kọ́kọ́ sè é, lẹ́yìn náà ẹ bò ó.\n\nÌmọ̀ràn NCDC: ẹ sè omi tí ẹ máa mu, kí ẹ sì tọ́jú rẹ̀ sínú ohun èlò tó mọ́ tó ní ìdérí.\n\n1. Ẹ bẹ̀rẹ̀ pẹ̀lú omi láti ibi tí ẹ mọ̀ pé ó dára\n2. Ẹ gbé omi náà kaná títí yóò fi hó\n3. Ẹ dà á sínú ìkòkò tàbí ìgò tó mọ́ tó ní ìdérí\n\n✕ Mímu omi láti inú táǹkì tàbí garawa tí wọ́n fi sílẹ̀ láìbò\n✓ Ẹ máa bo omi mímu nígbà gbogbo\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\n#PublicService #Oyo #WaterSupply #Oluyole #SafeWater\n\nẸ máa bo omi mímu nígbà gbogbo.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Omi mímu tó mọ́ nílé: ẹ kọ́kọ́ sè é, lẹ́yìn náà ẹ bò ó.*\nÌmọ̀ràn NCDC: ẹ sè omi tí ẹ máa mu, kí ẹ sì tọ́jú rẹ̀ sínú ohun èlò tó mọ́ tó ní ìdérí.\n\n1. Ẹ bẹ̀rẹ̀ pẹ̀lú omi láti ibi tí ẹ mọ̀ pé ó dára\n2. Ẹ gbé omi náà kaná títí yóò fi hó\n3. Ẹ dà á sínú ìkòkò tàbí ìgò tó mọ́ tó ní ìdérí\n\n✓ Ẹ máa bo omi mímu nígbà gbogbo\n✕ Mímu omi láti inú táǹkì tàbí garawa tí wọ́n fi sílẹ̀ láìbò\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\nẸ máa bo omi mímu nígbà gbogbo.",
+"sms": "SAMPLE. Oyo · Water: Omi mímu tó mọ́ nílé: ẹ kọ́kọ́ sè é, lẹ́yìn náà ẹ bò ó. Ẹ máa bo omi mímu nígbà gbogbo."
+},
+"ig": {
+"headline": "Mmiri ọṅụṅụ dị ọcha n'ụlọ: sie ya mbụ, kpuchie ya emesịa.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nMmiri ọṅụṅụ dị ọcha n'ụlọ: sie ya mbụ, kpuchie ya emesịa.\n\nNdụmọdụ NCDC: sie mmiri ị ga-aṅụ, wee debe ya n'ihe nchekwa dị ọcha nwere mkpuchi.\n\n1. Malite na mmiri si ebe ị maara na ọ dị mma\n2. Kpoo mmiri ahụ ọkụ ruo mgbe ọ sụrụ\n3. Wụnye ya n'ite ma ọ bụ karama dị ọcha nwere mkpuchi\n\n✕ Ịṅụ mmiri site na tankị ma ọ bụ bọket a hapụrụ oghe\n✓ Kpuchie mmiri ọṅụṅụ mgbe niile\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\n#PublicService #Oyo #WaterSupply #Oluyole #SafeWater\n\nKpuchie mmiri ọṅụṅụ mgbe niile.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Mmiri ọṅụṅụ dị ọcha n'ụlọ: sie ya mbụ, kpuchie ya emesịa.*\nNdụmọdụ NCDC: sie mmiri ị ga-aṅụ, wee debe ya n'ihe nchekwa dị ọcha nwere mkpuchi.\n\n1. Malite na mmiri si ebe ị maara na ọ dị mma\n2. Kpoo mmiri ahụ ọkụ ruo mgbe ọ sụrụ\n3. Wụnye ya n'ite ma ọ bụ karama dị ọcha nwere mkpuchi\n\n✓ Kpuchie mmiri ọṅụṅụ mgbe niile\n✕ Ịṅụ mmiri site na tankị ma ọ bụ bọket a hapụrụ oghe\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\nKpuchie mmiri ọṅụṅụ mgbe niile.",
+"sms": "SAMPLE. Oyo · Water: Mmiri ọṅụṅụ dị ọcha n'ụlọ: sie ya mbụ, kpuchie ya emesịa. Kpuchie mmiri ọṅụṅụ mgbe niile."
+}
+}
+},
+{
+"id": "C-LG-OY-Oluyole-births",
+"slug": "lg-oy-oluyole-births",
+"body": "Oluyole LG",
+"name": "Oluyole Local Government",
+"langs": {
+"en": {
+"headline": "New baby in Oluyole? Register the birth for free.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "en",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nNew baby in Oluyole? Register the birth for free.\n\nNPC centres register births free for every child under five.\n\n1. Go to the NPC birth registration point for Oluyole\n2. Do it before the child's fifth birthday\n3. Store the certificate in a safe place\n\n✕ No one should charge you to register a child under five\n✓ Make sure the birth is on record before age five\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\n#PublicService #Oyo #BirthsAndDeaths #Oluyole #BirthRegistration\n\nMake sure the birth is on record before age five.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*New baby in Oluyole? Register the birth for free.*\nNPC centres register births free for every child under five.\n\n1. Go to the NPC birth registration point for Oluyole\n2. Do it before the child's fifth birthday\n3. Store the certificate in a safe place\n\n✓ Make sure the birth is on record before age five\n✕ No one should charge you to register a child under five\n\nSponsored by Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole.\n\nMake sure the birth is on record before age five.",
+"sms": "SAMPLE. New baby in Oluyole? Birth registration is free at the NPC centre for every child under five. Do not pay anybody for it."
+},
+"pcm": {
+"headline": "New pikin for Oluyole? Register di birth free.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nNew pikin for Oluyole? Register di birth free.\n\nNPC centre dey register birth free for every pikin wey never reach five years.\n\n1. Go NPC birth registration point for Oluyole\n2. Do am before di pikin fifth birthday\n3. Keep di certificate for safe place\n\n✕ Pay anybody money to register pikin wey never reach five\n✓ Make sure say di birth enter record before di pikin reach five\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\n#PublicService #Oyo #BirthsAndDeaths #Oluyole #BirthRegistration\n\nMake sure say di birth enter record before di pikin reach five.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*New pikin for Oluyole? Register di birth free.*\nNPC centre dey register birth free for every pikin wey never reach five years.\n\n1. Go NPC birth registration point for Oluyole\n2. Do am before di pikin fifth birthday\n3. Keep di certificate for safe place\n\n✓ Make sure say di birth enter record before di pikin reach five\n✕ Pay anybody money to register pikin wey never reach five\n\nNa Tolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, sponsor dis message.\n\nMake sure say di birth enter record before di pikin reach five.",
+"sms": "SAMPLE. Oluyole LG: New pikin for Oluyole? Register di birth free. Make sure say di birth enter record before di pikin reach five."
+},
+"ha": {
+"headline": "Sabon jariri a Oluyole? Yi rajistar haihuwarsa kyauta.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nSabon jariri a Oluyole? Yi rajistar haihuwarsa kyauta.\n\nCibiyoyin NPC suna rajistar haihuwa kyauta ga kowane yaro ƙasa da shekara biyar.\n\n1. Je wurin rajistar haihuwa na NPC na Oluyole\n2. Yi shi kafin yaron ya cika shekara biyar\n3. Ajiye takardar shaidar a wuri mai aminci\n\n✕ Biyan kowa kuɗi don rajistar yaro ƙasa da shekara biyar\n✓ Tabbatar an yi rajistar haihuwar kafin shekara biyar\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\n#PublicService #Oyo #BirthsAndDeaths #Oluyole #BirthRegistration\n\nTabbatar an yi rajistar haihuwar kafin shekara biyar.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Sabon jariri a Oluyole? Yi rajistar haihuwarsa kyauta.*\nCibiyoyin NPC suna rajistar haihuwa kyauta ga kowane yaro ƙasa da shekara biyar.\n\n1. Je wurin rajistar haihuwa na NPC na Oluyole\n2. Yi shi kafin yaron ya cika shekara biyar\n3. Ajiye takardar shaidar a wuri mai aminci\n\n✓ Tabbatar an yi rajistar haihuwar kafin shekara biyar\n✕ Biyan kowa kuɗi don rajistar yaro ƙasa da shekara biyar\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ne ya ɗauki nauyin wannan saƙo.\n\nTabbatar an yi rajistar haihuwar kafin shekara biyar.",
+"sms": "SAMPLE. Oluyole LG: Sabon jariri a Oluyole? Yi rajistar haihuwarsa kyauta. Tabbatar an yi rajistar haihuwar kafin shekara biyar."
+},
+"yo": {
+"headline": "Ọmọ tuntun ní Oluyole? Ẹ forúkọ ìbí rẹ̀ sílẹ̀ lọ́fẹ̀ẹ́.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nỌmọ tuntun ní Oluyole? Ẹ forúkọ ìbí rẹ̀ sílẹ̀ lọ́fẹ̀ẹ́.\n\nÀwọn ibùdó NPC ń forúkọ ìbí sílẹ̀ lọ́fẹ̀ẹ́ fún gbogbo ọmọ tí kò tíì pé ọdún márùn-ún.\n\n1. Ẹ lọ sí ibi ìforúkọsílẹ̀ ìbí NPC fún Oluyole\n2. Ẹ ṣe é kí ọmọ náà tó pé ọdún márùn-ún\n3. Ẹ tọ́jú ìwé ẹ̀rí ìbí náà sí ibi tó dájú\n\n✕ Sísan owó fún ẹnikẹ́ni láti forúkọ ọmọ tí kò tíì pé ọdún márùn-ún sílẹ̀\n✓ Ẹ rí i dájú pé ìbí ọmọ wà nínú àkọsílẹ̀ kí ó tó pé ọdún márùn-ún\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\n#PublicService #Oyo #BirthsAndDeaths #Oluyole #BirthRegistration\n\nẸ rí i dájú pé ìbí ọmọ wà nínú àkọsílẹ̀ kí ó tó pé ọdún márùn-ún.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Ọmọ tuntun ní Oluyole? Ẹ forúkọ ìbí rẹ̀ sílẹ̀ lọ́fẹ̀ẹ́.*\nÀwọn ibùdó NPC ń forúkọ ìbí sílẹ̀ lọ́fẹ̀ẹ́ fún gbogbo ọmọ tí kò tíì pé ọdún márùn-ún.\n\n1. Ẹ lọ sí ibi ìforúkọsílẹ̀ ìbí NPC fún Oluyole\n2. Ẹ ṣe é kí ọmọ náà tó pé ọdún márùn-ún\n3. Ẹ tọ́jú ìwé ẹ̀rí ìbí náà sí ibi tó dájú\n\n✓ Ẹ rí i dájú pé ìbí ọmọ wà nínú àkọsílẹ̀ kí ó tó pé ọdún márùn-ún\n✕ Sísan owó fún ẹnikẹ́ni láti forúkọ ọmọ tí kò tíì pé ọdún márùn-ún sílẹ̀\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, ló ṣe onígbọ̀wọ́ ìkéde yìí.\n\nẸ rí i dájú pé ìbí ọmọ wà nínú àkọsílẹ̀ kí ó tó pé ọdún márùn-ún.",
+"sms": "SAMPLE. Oluyole LG: Ọmọ tuntun ní Oluyole? Ẹ forúkọ ìbí rẹ̀ sílẹ̀ lọ́fẹ̀ẹ́. Ẹ rí i dájú pé ìbí ọmọ wà nínú àkọsílẹ̀ kí ó tó pé ọdún márùn-ún."
+},
+"ig": {
+"headline": "Nwa ọhụrụ n'Oluyole? Debanye aha ọmụmụ ya n'efu.",
+"quote": "",
+"page": null,
+"cite": "",
+"tr": "machine",
+"caption": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\nNwa ọhụrụ n'Oluyole? Debanye aha ọmụmụ ya n'efu.\n\nEbe NPC na-edebanye aha ọmụmụ n'efu maka nwa ọ bụla na-erubeghị afọ ise.\n\n1. Gaa ebe ndebanye aha ọmụmụ NPC maka Oluyole\n2. Mee ya tupu nwa ahụ eruo afọ ise\n3. Chekwaa asambodo ọmụmụ ahụ n'ebe dị nchebe\n\n✕ Ịkwụ onye ọ bụla ego iji debanye aha nwa na-erubeghị afọ ise\n✓ Hụ na ọmụmụ nwa ahụ dị n'ndekọ tupu afọ ise\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\n#PublicService #Oyo #BirthsAndDeaths #Oluyole #BirthRegistration\n\nHụ na ọmụmụ nwa ahụ dị n'ndekọ tupu afọ ise.",
+"first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+"whatsapp": "[SAMPLE · MOCK-UP · NOT A REAL SPONSORSHIP]\n\n*Nwa ọhụrụ n'Oluyole? Debanye aha ọmụmụ ya n'efu.*\nEbe NPC na-edebanye aha ọmụmụ n'efu maka nwa ọ bụla na-erubeghị afọ ise.\n\n1. Gaa ebe ndebanye aha ọmụmụ NPC maka Oluyole\n2. Mee ya tupu nwa ahụ eruo afọ ise\n3. Chekwaa asambodo ọmụmụ ahụ n'ebe dị nchebe\n\n✓ Hụ na ọmụmụ nwa ahụ dị n'ndekọ tupu afọ ise\n✕ Ịkwụ onye ọ bụla ego iji debanye aha nwa na-erubeghị afọ ise\n\nTolulope Tiwalola Akande-Sadipe, Candidate for House of Representatives, Oluyole, kwadoro ozi a.\n\nHụ na ọmụmụ nwa ahụ dị n'ndekọ tupu afọ ise.",
+"sms": "SAMPLE. Oluyole LG: Nwa ọhụrụ n'Oluyole? Debanye aha ọmụmụ ya n'efu. Hụ na ọmụmụ nwa ahụ dị n'ndekọ tupu afọ ise."
+}
+}
+}
+]
+},
+{
+"day": 3,
+"date": "2026-12-07",
+"planned": 3,
+"lead": "Health Insurance Agency",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 4,
+"date": "2026-12-08",
+"planned": 2,
+"lead": "Oluyole: report a road fault",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 5,
+"date": "2026-12-09",
+"planned": 2,
+"lead": "Oluyole: house numbers",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 6,
+"date": "2026-12-10",
+"planned": 3,
+"lead": "Ministry of Information (know this body)",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 7,
+"date": "2026-12-11",
+"planned": 2,
+"lead": "Internal Revenue Service (know this body)",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 8,
+"date": "2026-12-12",
+"planned": 2,
+"lead": "Ministry of Agriculture: seeds",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 9,
+"date": "2026-12-13",
+"planned": 3,
+"lead": "Ministry of Education: nine years",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 10,
+"date": "2026-12-14",
+"planned": 2,
+"lead": "Solid Waste Mgt Authority: drains",
+"run": [
+1
+],
+"items": []
+},
+{
+"day": 11,
+"date": "2026-12-15",
+"planned": 2,
+"lead": "Ministry of Health (know this body)",
+"run": [
+1,
+2
+],
+"items": []
+},
+{
+"day": 12,
+"date": "2026-12-16",
+"planned": 3,
+"lead": "Oluyole council: what it does",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 13,
+"date": "2026-12-17",
+"planned": 2,
+"lead": "Health Insurance Agency",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 14,
+"date": "2026-12-18",
+"planned": 2,
+"lead": "SUBEB: free primary and JSS",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 15,
+"date": "2026-12-19",
+"planned": 3,
+"lead": "Traffic Mgt Authority: seat belts",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 16,
+"date": "2026-12-20",
+"planned": 2,
+"lead": "Ministry of Information (know this body)",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 17,
+"date": "2026-12-21",
+"planned": 2,
+"lead": "Oluyole: refuse and drains",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 18,
+"date": "2026-12-22",
+"planned": 3,
+"lead": "Ministry of Works (know this body)",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 19,
+"date": "2026-12-23",
+"planned": 2,
+"lead": "Ministry of Education: nine years",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 20,
+"date": "2026-12-24",
+"planned": 2,
+"lead": "Ministry of Trade (know this body)",
+"run": [
+2
+],
+"items": []
+},
+{
+"day": 21,
+"date": "2026-12-25",
+"planned": 3,
+"lead": "Ministry of Women Affairs (know this body)",
+"run": [
+2,
+3
+],
+"items": []
+},
+{
+"day": 22,
+"date": "2026-12-26",
+"planned": 2,
+"lead": "Oluyole council: what it does",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 23,
+"date": "2026-12-27",
+"planned": 2,
+"lead": "Oluyole: free birth registration",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 24,
+"date": "2026-12-28",
+"planned": 3,
+"lead": "Oluyole: council receipt for fees",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 25,
+"date": "2026-12-29",
+"planned": 2,
+"lead": "Traffic Mgt Authority: seat belts",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 26,
+"date": "2026-12-30",
+"planned": 2,
+"lead": "PHC Agency: free vaccines",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 27,
+"date": "2026-12-31",
+"planned": 3,
+"lead": "Ministry of Lands: land search",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 28,
+"date": "2027-01-01",
+"planned": 2,
+"lead": "Ministry of Works (know this body)",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 29,
+"date": "2027-01-02",
+"planned": 2,
+"lead": "Ministry of Local Government (know this body)",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 30,
+"date": "2027-01-03",
+"planned": 3,
+"lead": "Oluyole: free vaccines",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 31,
+"date": "2027-01-04",
+"planned": 2,
+"lead": "Ministry of Women Affairs (know this body)",
+"run": [
+3
+],
+"items": []
+},
+{
+"day": 32,
+"date": "2027-01-05",
+"planned": 2,
+"lead": "Oyo SEMA: call 112",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 33,
+"date": "2027-01-06",
+"planned": 3,
+"lead": "Water Corporation: boil water",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 34,
+"date": "2027-01-07",
+"planned": 2,
+"lead": "Oluyole: council receipt for fees",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 35,
+"date": "2027-01-08",
+"planned": 2,
+"lead": "Oluyole: report a road fault",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 36,
+"date": "2027-01-09",
+"planned": 3,
+"lead": "Oluyole: house numbers",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 37,
+"date": "2027-01-10",
+"planned": 2,
+"lead": "Ministry of Lands: land search",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 38,
+"date": "2027-01-11",
+"planned": 2,
+"lead": "Internal Revenue Service (know this body)",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 39,
+"date": "2027-01-12",
+"planned": 3,
+"lead": "Ministry of Agriculture: seeds",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 40,
+"date": "2027-01-13",
+"planned": 2,
+"lead": "Oluyole: free vaccines",
+"run": [
+4
+],
+"items": []
+},
+{
+"day": 41,
+"date": "2027-01-14",
+"planned": 3,
+"lead": "Solid Waste Mgt Authority: drains",
+"run": [
+4
+],
+"items": []
+}
+]
+}
